@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>الملف التعريفي | المعلمة حمدة صالح آل صلاح</title>
+
+<!-- Fonts + Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+/* ===================== THEME: Pink Blossom ===================== */
+:root{
+  --bg:#fff9fb;
+  --card:#ffffff;
+  --ink:#38202b;
+  --muted:#7a5a67;
+  --brand:#ffe6ee;    /* light pink chip/bg */
+  --brand-2:#ffd3e0;  /* stronger light pink */
+  --line:#f5dbe4;
+  --accent:#fff0f5;
+  --brand-ink:#c2185b; /* deep rose */
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',sans-serif}
+html{scroll-behavior:smooth}
+a{color:#c2185b;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:0 18px}
+
+/* ===================== TOPBAR ===================== */
+.topbar{
+  position:sticky; top:0; z-index:120;
+  background:linear-gradient(180deg, rgba(255,240,245,.78), rgba(255,240,245,.60));
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 6px 20px rgba(194,24,91,.10);
+}
+.topbar .row{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 0}
+.brand{
+  display:flex;align-items:center;gap:12px;min-width:0;padding:6px 10px;border-radius:14px;
+  background:linear-gradient(180deg,#fff,#fff6f9);border:1px solid #ffdbe6;box-shadow:0 8px 18px rgba(194,24,91,.10);
+}
+.brand .mark{width:40px;height:40px;border-radius:12px;background:conic-gradient(from 0deg,#ffd7e4,#fff0f6,#ffd7e4);border:1px solid #ffc7d8;box-shadow:inset 0 0 0 5px rgba(255,255,255,.7)}
+.brand .title{display:flex;flex-direction:column;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand .title b{color:var(--brand-ink);font-weight:800}
+.brand .title small{color:#b03a69;font-weight:700}
+.lang-switch{display:flex;gap:8px;align-items:center}
+.lang-switch button,.login-btn,.nav-btn{
+  background:var(--brand);color:var(--brand-ink);border:1px solid #ffd6e4;border-radius:12px;
+  padding:8px 12px;font-weight:800;cursor:pointer;box-shadow:0 2px 0 #ffc8da
+}
+.lang-switch .secondary{background:#ffeef5;color:#a31452;border:1px solid var(--line)}
+#sectionsBtn{background:#fff0f5;color:#a31452;border:1px solid var(--line)}
+.menu{display:none !important}
+[data-guard]{display:none}
+
+/* Sections quick panel */
+#sectionsPanel{
+  position:fixed;inset-inline-end:16px;top:66px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;box-shadow:0 14px 40px rgba(194,24,91,.12);padding:10px;display:none;z-index:140;max-height:60vh;overflow:auto;min-width:240px
+}
+#sectionsPanel a{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;color:#a31452;font-weight:700}
+#sectionsPanel a i{color:#e06b96}
+#sectionsPanel a:hover{background:var(--accent)}
+
+/* ===================== HERO (Completely Restyled) ===================== */
+.hero{
+  position:relative;isolation:isolate;padding:clamp(28px,5vw,74px) 0 40px;
+  background:
+    radial-gradient(1100px 560px at 85% -20%, #ffd3e0 0%, rgba(255,245,250,0.98) 62%),
+    linear-gradient(135deg,#ffe9f1 0%,#ffd6e4 45%,#fff2f6 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:90px;z-index:-1;
+  background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="120" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,70 C240,120 480,0 720,60 C960,115 1200,25 1440,70 L1440,120 L0,120 Z" fill="%23ffd3e0"/></svg>') center/cover no-repeat;opacity:.9;
+}
+
+/* New two-column hero */
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(16px,3vw,28px);align-items:center}
+@media (max-width:980px){.hero-inner{grid-template-columns:1fr}}
+.hero-card{
+  background:linear-gradient(180deg,#ffffff 0%, #fff7fb 100%);
+  border:1px solid var(--line); border-radius:20px; padding:22px;
+  box-shadow:0 16px 44px rgba(194,24,91,.12);
+}
+.hero-title{margin:0 0 6px;font-size:clamp(26px,5vw,42px);color:#a31452;font-weight:900}
+.hero-sub{margin:0 0 14px;font-size:clamp(14px,2.2vw,18px);color:#c2185b;font-weight:700}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:999px;background:#fff0f6;border:1px solid #ffd6e4;color:#a31452;font-weight:700}
+.badge i{color:#e06b96}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{
+  background:var(--brand);color:var(--brand-ink);border:1px solid #ffd6e4;border-radius:12px;
+  padding:10px 14px;font-weight:900;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease
+}
+.btn:hover{background:#ffe6ee;color:#a31452;border:1px solid var(--line)}
+.btn.secondary{background:#fff0f5;color:#a31452;border:1px solid var(--line)}
+.hero-figure{
+  aspect-ratio:4/3;border-radius:22px;border:1px solid var(--line);
+  background:radial-gradient(700px 300px at 20% 10%,#fff 0%,#fff7fb 70%);
+  box-shadow:0 18px 50px rgba(255,160,190,.45);display:grid;place-items:center;overflow:hidden
+}
+.hero-figure svg{width:92%;height:auto;opacity:.96}
+
+/* ===================== SECTION SHELL ===================== */
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(194,24,91,.08);padding:24px;margin:22px auto;scroll-margin-top:90px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-inline:8px;margin:-4px -6px 12px}
+.section-head .title{margin:0;color:#a31452;display:flex;align-items:center;gap:10px;border-inline-start:6px solid var(--brand-2);padding-inline-start:10px}
+.section-head .title i{color:#e06b96}
+.section-head .actions{display:flex;gap:8px}
+.btn.icon{width:34px;height:34px;padding:0;display:inline-flex;align-items:center;justify-content:center;border-radius:10px}
+.btn.icon i{font-size:14px}
+.lead{font-size:18px;line-height:1.9}
+
+/* ===================== MEDIA GRID (bigger on phones) ===================== */
+.media-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+@media (max-width:560px){.media-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}
+.media-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 18px rgba(194,24,91,.07);overflow:hidden}
+.media-thumb{position:relative;width:100%;background:#000;overflow:hidden}
+.media-thumb[data-kind="image"]{aspect-ratio:3/2}
+.media-thumb[data-kind="video"]{aspect-ratio:16/9}
+.media-thumb img,.media-thumb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;background:#fff}
+.media-actions{position:absolute;top:8px;inset-inline-end:8px;display:flex;gap:6px;z-index:2}
+.icon-btn{background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:10px;padding:6px;cursor:pointer}
+
+/* PDF tile */
+.media-pdf{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 18px rgba(194,24,91,.07);overflow:hidden}
+.media-pdf .thumb{position:relative;width:100%;aspect-ratio:3/4;background:#ffeaf2;border-bottom:1px solid var(--line);display:grid;place-items:center}
+.media-pdf .thumb embed{width:100%;height:100%;border:0;display:block}
+.media-pdf .thumb .pdf-open{position:absolute;inset:0;border:0;background:transparent;cursor:zoom-in}
+.media-pdf .thumb .pdf-actions{position:absolute;top:10px;inset-inline-end:10px;display:flex;gap:6px}
+.media-pdf .pdf-body{padding:12px 12px 14px}
+.media-pdf .pdf-name{font-weight:800;color:#a31452;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ===================== CV ===================== */
+.cv-grid{display:grid;grid-template-columns:1fr 2fr;gap:16px}
+@media (max-width:900px){.cv-grid{grid-template-columns:1fr}}
+.cv-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.cv-card h4{margin:0 0 8px;color:#a31452}
+.cv-card ul{margin:0;padding-inline-start:18px}
+.cv-card .kvs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cv-card .kvs li{background:#fff8fb;border:1px solid var(--line);border-radius:12px;padding:12px}
+.cv-card .kvs .tag{font-weight:700;margin-inline-end:8px;color:#a31452}
+.cv-card .kvs .meta{display:block;color:#666;margin-top:6px}
+.cv-card.pink-glow{
+  background:linear-gradient(180deg,#ffffff,#fff6fa);
+  border-color:#ffe2eb;
+  box-shadow:0 10px 28px rgba(194,24,91,.16),0 1px 0 rgba(255,245,250,.9) inset;
+}
+
+/* ===================== FOOTER ===================== */
+footer{background:#ffe6ee;border-top:1px solid var(--line);text-align:center;padding:18px;color:#a31452;font-weight:800}
+footer .en{font-family:'Poppins',sans-serif;font-weight:600;color:#444}
+
+/* ===================== LANGUAGE ===================== */
+.lang-ar [data-en], .lang-en [data-ar]{display:none}
+.lang-en{direction:ltr;font-family:'Poppins',sans-serif}
+.lang-en .section-head .title{border-inline-start:none;border-inline-end:6px solid var(--brand-2);padding-inline-start:0;padding-inline-end:10px}
+
+/* ===================== OVERLAY (Popup Modal) ===================== */
+body.no-scroll{overflow:hidden}
+#overlay{
+  position:fixed;inset:0;background:rgba(56,32,43,.64);
+  display:none;align-items:center;justify-content:center;padding:16px;z-index:150;
+  -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px);
+}
+#overlay.show{display:flex;animation:fadeIn .15s ease-out}
+#overlay .win{
+  width:min(980px,96vw);max-height:92vh;background:#fff;border:1px solid var(--line);
+  border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  display:flex;flex-direction:column;overflow:hidden;transform:scale(.98);animation:popIn .18s ease-out forwards;
+}
+#overlay .toolbar{
+  position:sticky;top:0;display:flex;align-items:center;gap:8px;justify-content:space-between;
+  padding:8px 10px;background:linear-gradient(180deg,#fff,#fff6fa);border-bottom:1px solid var(--line);z-index:2
+}
+#overlay .toolbar .title{display:flex;align-items:center;gap:10px;font-weight:800;color:#a31452;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#overlay .toolbar .actions{display:flex;gap:8px}
+#overlay .toolbar .btnx{
+  background:#fff0f5;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:800;cursor:pointer
+}
+#overlay .toolbar .btnx[data-action="close"]{background:#ffd6e4;color:#7c163f;border-color:#ffc4d4}
+#overlay .content{position:relative;overflow:auto;-webkit-overflow-scrolling:touch;background:#000}
+#overlay .content-inner{display:grid;place-items:center;padding:0;margin:0;min-height:60vh}
+#overlay .content img{max-width:100%;height:auto;display:block}
+#overlay .content video{max-width:100%;max-height:84vh;display:block}
+#overlay .content iframe{width:100%;height:84vh;border:0;display:block;background:#111}
+@media (max-width:560px){#overlay .toolbar .btnx{padding:10px 12px}#overlay .content iframe{height:82vh}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{to{transform:scale(1)}}
+
+/* ===================== MODAL (Auth) ===================== */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;z-index:200}
+.modal .panel{background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.2);padding:20px;min-width:320px;max-width:90vw}
+.modal.show{display:flex}
+.input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+
+/* ===================== SKILLS ===================== */
+.skills-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.skill{
+  position:relative;background:linear-gradient(180deg,#ffffff 0%, #fff8fb 100%);
+  border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 22px rgba(194,24,91,.08);
+  padding:18px 16px;min-height:160px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:8px;
+  transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.skill:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(194,24,91,.14);border-color:#ffdbe6;background:linear-gradient(180deg,#ffffff 0%, #ffeef5 100%)}
+.skill i{
+  font-size:22px;color:#c2185b;background:#ffe6ef;border:1px solid #ffd6e4;border-radius:10px;padding:8px;line-height:1;
+  display:inline-flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(194,24,91,.10)
+}
+.skill h4{margin:4px 0 0;font-size:18px;color:#a31452;font-weight:800}
+.skill p{margin:0;color:var(--muted);line-height:1.7}
+
+/* ===================== REVEAL ===================== */
+.reveal{opacity:0;transform:translateY(14px) scale(.98);transition:opacity .45s ease, transform .45s ease}
+.reveal.show{opacity:1;transform:none}
+
+/* ===================== RESPONSIVE POLISH ===================== */
+@media (max-width:680px){
+  .topbar .row{grid-template-columns:auto 1fr auto;gap:8px}
+  .lang-switch button,.login-btn,.nav-btn{padding:6px 10px;font-size:12px;border-radius:10px;white-space:nowrap}
+  .hero{padding:24px 0 30px}
+  section{padding:16px;margin:16px auto}
+  .lead{font-size:16px;line-height:1.8}
+}
+@media (max-width:520px){
+  .topbar .row{grid-template-columns:1fr;row-gap:8px}
+  .brand{justify-content:center}
+  .lang-switch{justify-content:center;flex-wrap:wrap}
+  #sectionsPanel{inset:0;top:auto;bottom:0;border-radius:16px 16px 0 0;min-width:auto;max-height:75vh;padding:12px;border:0;box-shadow:0 -8px 24px rgba(0,0,0,.14)}
+}
+
+/* Lists */
+section ul{padding-inline-start:1.2em}
+section li{list-style:disc inside;line-height:1.9;overflow-wrap:anywhere}
+
+/* Reduced motion */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+
+<body class="lang-ar">
+<!-- ===================== Topbar ===================== -->
+<div class="topbar" role="navigation">
+  <div class="container row">
+    <div class="brand" aria-label="Site brand">
+      <div class="mark" aria-hidden="true"></div>
+      <div class="title">
+        <b data-ar>المعلمة حمدة صالح آل صلاح</b>
+        <b data-en>Teacher Hamdah Al-Salah</b>
+        <small data-ar>لغة عربية | الصف الثالث الابتدائي</small>
+        <small data-en>Arabic • Grade 3 (Elementary)</small>
+      </div>
+    </div>
+
+    <div></div>
+
+    <div class="lang-switch" aria-label="Language and account">
+      <button id="sectionsBtn" class="nav-btn" aria-haspopup="true" aria-expanded="false">
+        <i class="fa-solid fa-list"></i> <span data-ar>القائمة</span><span data-en>Sections</span>
+      </button>
+      <button class="secondary" id="to-ar" aria-label="Arabic">العربية</button>
+      <button id="to-en" aria-label="English">English</button>
+      <button id="loginBtn" class="login-btn" title="تسجيل الدخول" aria-label="Login"><i class="fa-solid fa-user"></i></button>
+      <button id="logoutBtn" class="login-btn" style="display:none" title="تسجيل الخروج" aria-label="Logout"><i class="fa-solid fa-right-from-bracket"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- Floating Sections Panel -->
+<div id="sectionsPanel" aria-label="Sections"></div>
+
+<!-- ===================== HERO (new) ===================== -->
+<header class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-card">
+        <h1 class="hero-title" data-ar>المعلمة حمدة صالح آل صلاح</h1>
+        <h1 class="hero-title" data-en>Teacher Hamdah Al-Salah</h1>
+        <h2 class="hero-sub" data-ar>لغة عربية | الصف الثالث الابتدائي</h2>
+        <h2 class="hero-sub" data-en>Arabic • Grade 3 (Elementary)</h2>
+        <div class="hero-badges">
+          <span class="badge"><i class="fa-solid fa-heart"></i><span data-ar>بيئة تعلم دافئة</span><span data-en>Warm learning</span></span>
+          <span class="badge"><i class="fa-solid fa-wand-magic-sparkles"></i><span data-ar>تصميم جذّاب</span><span data-en>Engaging design</span></span>
+          <span class="badge"><i class="fa-solid fa-clipboard-check"></i><span data-ar>تقويم بنائي</span><span data-en>Formative assessment</span></span>
+        </div>
+        <div class="cta">
+          <a class="btn" href="#cv" data-ar><i class="fa-solid fa-id-card"></i> السيرة الذاتية</a>
+          <a class="btn" href="#cv" data-en><i class="fa-solid fa-id-card"></i> CV</a>
+          <a class="btn secondary" href="#about" data-ar><i class="fa-solid fa-book-open"></i> نبذة</a>
+          <a class="btn secondary" href="#about" data-en><i class="fa-solid fa-book-open"></i> About</a>
+        </div>
+      </div>
+
+      <div class="hero-figure" aria-hidden="true">
+        <svg viewBox="0 0 600 450" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="gPink" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff2f6"/></linearGradient></defs>
+          <rect x="20" y="20" width="560" height="410" rx="24" fill="url(#gPink)" stroke="#ffd8e6"/>
+          <g fill="none" stroke="#ffc7d8" stroke-width="2">
+            <path d="M40 120 Q140 60 240 120 T440 120 T760 120" />
+            <path d="M40 200 Q160 150 280 200 T520 200 T760 200" />
+            <path d="M40 280 Q120 330 200 280 T360 280 T760 280" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== MAIN ===================== -->
+<main class="container">
+
+<!-- ===== About ===== -->
+<section id="about" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-book-open"></i><span data-ar>نبذة تعريفية</span><span data-en>About</span></h3>
+  </div>
+  <p class="lead" data-ar>
+    معلّمة لغة عربية للصف الثالث الابتدائي تركّز على بناء المهارات الأساسية: القراءة الجهرية والفهم القرائي،
+    والكتابة الصحيحة، والتواصل اللغوي المهذّب، عبر أنشطة تفاعلية وتقويمات بنائية تتدرّج في الصعوبة.
+  </p>
+  <p class="lead" data-en>
+    Grade-3 Arabic teacher focusing on core skills: reading fluency & comprehension, accurate writing,
+    and polite communication through interactive activities and formative checks.
+  </p>
+</section>
+
+<!-- ===== Introduction ===== -->
+<section id="intro" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-paragraph"></i><span data-ar>المقدمة</span><span data-en>Introduction</span></h3>
+  </div>
+  <p class="lead" data-ar>
+    يقدّم هذا الملف عرضًا موجزًا لممارساتي في تدريس العربية للمرحلة الابتدائية (الصف الثالث)،
+    وأبرز الشواهد الصفّية والأنشطة والأوراق والأدوات الرقمية، وخطط تحسين مبنية على تحليل نتائج الطلبة.
+  </p>
+  <p class="lead" data-en>
+    This portfolio summarizes my Grade-3 Arabic teaching practices, classroom evidence, activities,
+    and data-informed improvement plans.
+  </p>
+</section>
+
+<!-- ===== Vision 2030 ===== -->
+<section id="vision" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-eye"></i><span data-ar>الرؤية – تماشيًا مع رؤية السعودية 2030</span><span data-en>Vision – Aligned with Saudi Vision 2030</span></h3>
+  </div>
+  <p class="lead" data-ar>
+    تنمية محبة العربية والاعتزاز بالهوية، ورفع نواتج التعلم الأساسية في القراءة والكتابة،
+    وتفعيل الشراكة مع الأسرة والمدرسة، وبناء متعلم طموح يمتلك كفاءات القرن الحادي والعشرين.
+  </p>
+  <p class="lead" data-en>
+    Grow love for Arabic, strengthen core literacy, foster school–family partnership,
+    and develop ambitious learners with 21st-century competencies.
+  </p>
+</section>
+
+<!-- ===== Mission ===== -->
+<section id="mission" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-bullseye"></i><span data-ar>الرسالة</span><span data-en>Mission</span></h3>
+  </div>
+  <p class="lead" data-ar>
+    تمكين طالب الصف الثالث من القراءة الصحيحة والفهم، والكتابة السليمة، والتعبير الشفهي المهذّب،
+    عبر ممارسات تواصلية وتعلّم تعاوني وتقويم بنائي مستمر.
+  </p>
+  <p class="lead" data-en>
+    Empower Grade-3 students to read, comprehend, write accurately, and speak politely through communicative,
+    collaborative learning and continuous formative assessment.
+  </p>
+</section>
+
+<!-- ===== Saudi Education Goals ===== -->
+<section id="ksa-goals" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-flag"></i><span data-ar>أهداف التعليم في السعودية</span><span data-en>Saudi Education Goals</span></h3>
+  </div>
+  <ul>
+    <li data-ar>ترسيخ الهوية والقيم الإسلامية والوطنية.</li>
+    <li data-ar>إتقان مهارات القراءة والكتابة والحساب في المراحل المبكرة.</li>
+    <li data-ar>بيئات تعلم آمنة ومحفّزة وشراكة فاعلة مع الأسرة.</li>
+    <li data-ar>رفع نواتج التعلم عبر التقويم البنائي وبيانات الأداء.</li>
+    <li data-ar>تمكين المعلم مهنيًا وتبنّي استراتيجيات تدريس فعّالة.</li>
+  </ul>
+</section>
+
+<!-- ===== Professional Ethics ===== -->
+<section id="ethics" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-scale-balanced"></i><span data-ar>ميثاق أخلاقيات المهنة ودوري كمعلمة</span><span data-en>Professional Ethics & My Role</span></h3>
+  </div>
+  <div class="cv-card pink-glow">
+    <h4 data-ar>الأسس والقيم</h4><h4 data-en>Core Values</h4>
+    <ul>
+      <li data-ar>الإخلاص والقدوة الحسنة وصون كرامة المهنة.</li>
+      <li data-ar>الصدق الأكاديمي واحترام الملكية الفكرية.</li>
+      <li data-ar>السلامة الرقمية وحماية الخصوصية.</li>
+    </ul>
+  </div>
+  <div class="cv-card pink-glow">
+    <h4 data-ar>مسؤوليتي تجاه الطلبة</h4><h4 data-en>Responsibility to Students</h4>
+    <ul>
+      <li data-ar>بيئة آمنة ومحفّزة، وتمكين الصوت الطلابي.</li>
+      <li data-ar>تمايز ودعم للمتعثرين، وخطط علاجية.</li>
+    </ul>
+  </div>
+  <div class="cv-card pink-glow">
+    <h4 data-ar>دوري المهني</h4><h4 data-en>My Teaching Role</h4>
+    <ul>
+      <li data-ar>تيسير تعلم لغوي تواصلي، وتوظيف استراتيجيات فعّالة.</li>
+      <li data-ar>تحليل بيانات الأداء لصنع قرارات تعليمية دقيقة.</li>
+      <li data-ar>شراكة بنّاءة مع الأسرة والمدرسة.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== CV (from your image; no phone/email) ===== -->
+<section id="cv" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-id-card"></i><span data-ar>السيرة الذاتية (CV)</span><span data-en>Curriculum Vitae</span></h3>
+  </div>
+  <div class="cv-grid">
+    <div class="cv-card pink-glow">
+      <h4 data-ar>البيانات الشخصية</h4><h4 data-en>Personal Details</h4>
+      <ul>
+        <li data-ar>الاسم: حمدة صالح آل صلاح</li>
+        <li data-en>Name: Hamdah Saleh Al-Salah</li>
+        <li data-ar>تاريخ الميلاد: ١٤١٩/٦/١٦هـ (الموافق ١٩٩٨/١٠/٦م)</li>
+        <li data-en>Birth: 16-06-1419H (06-10-1998G)</li>
+        <li data-ar>الجنسية: سعودية</li>
+        <li data-en>Nationality: Saudi</li>
+        <li data-ar>مكان الإقامة: نجران</li>
+        <li data-en>Residence: Najran</li>
+      </ul>
+    </div>
+
+    <div class="cv-card pink-glow">
+      <h4 data-ar>الهدف المهني</h4><h4 data-en>Objective</h4>
+      <p data-ar>
+        معلمة لغة عربية متخصصة للصف الثالث الابتدائي، لديّ خبرة عملية 3 سنوات شملت التعامل مع طلبة الدمج،
+        وأسعى لتوظيف خبرتي باللغة العربية واستراتيجيات التدريس في بيئة داعمة تسمح بالمشاركة الفعّالة
+        لتطوير العملية التعليمية ونموّ الطلبة.
+      </p>
+    </div>
+
+    <div class="cv-card pink-glow">
+      <h4 data-ar>المؤهلات العلمية</h4><h4 data-en>Education</h4>
+      <ul>
+        <li data-ar>بكالوريوس في اللغة العربية.</li>
+        <li data-en>B.A. in Arabic Language.</li>
+      </ul>
+    </div>
+
+    <div class="cv-card pink-glow">
+      <h4 data-ar>الخبرات العملية</h4><h4 data-en>Experience</h4>
+      <ul>
+        <li data-ar>معلمة لغة عربية لمدة ثلاث سنوات (مرحلة ابتدائية – الصف الثالث).</li>
+        <li data-ar>مسجّلة في منصات وزارة التعليم ومؤهلة للعمل بالتدريس.</li>
+        <li data-ar>حاصلة على رخصة المعلمين واجتازت الاختبارات المطلوبة.</li>
+      </ul>
+    </div>
+
+    <div class="cv-card pink-glow">
+      <h4 data-ar>المهارات</h4><h4 data-en>Skills</h4>
+      <ul>
+        <li data-ar>استراتيجيات فعّالة لتدريس اللغة العربية (قراءة، كتابة، استماع، محادثة).</li>
+        <li data-ar>خبرة في التعامل مع طلبة الدمج وتقديم الدعم التعليمي المناسب لهم.</li>
+        <li data-ar>مهارات تواصل وعلاقات بين-شخصية قوية.</li>
+        <li data-ar>العمل بفعالية ضمن فريق.</li>
+      </ul>
+    </div>
+
+    <div class="cv-card pink-glow">
+      <h4 data-ar>اللغات</h4><h4 data-en>Languages</h4>
+      <ul>
+        <li data-ar>العربية: اللغة الأم (إجادة تامة).</li>
+        <li data-ar>الإنجليزية: مستوى متوسط (قراءة وكتابة).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Certificates ===== -->
+<section id="certificates" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-award"></i><span data-ar>الشهادات الرسمية</span><span data-en>Official Certificates</span></h3>
+    <div class="actions" data-guard>
+      <label for="certsInput" class="btn icon" title="رفع شهادات (PDF/صور)"><i class="fa-solid fa-file-arrow-up"></i></label>
+      <input id="certsInput" type="file" multiple accept="application/pdf,image/*" hidden>
+    </div>
+  </div>
+  <div class="media-grid" id="certsGrid"></div>
+</section>
+
+<!-- ===== Al-Ithaa (School Broadcast) Videos ===== -->
+<section id="ithaa" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-broadcast-tower"></i><span data-ar>فيديوهات الإذاعة</span><span data-en>Al-Ithaa Videos</span></h3>
+    <div class="actions" data-guard>
+      <label for="ithaaInput" class="btn icon" title="رفع فيديوهات الإذاعة"><i class="fa-solid fa-upload"></i></label>
+      <input id="ithaaInput" type="file" multiple accept="video/*" hidden>
+    </div>
+  </div>
+  <div class="media-grid" id="ithaaGrid"></div>
+</section>
+
+<!-- ===== Strategy Media (images + videos) ===== -->
+<section id="strategy-media" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-lightbulb"></i><span data-ar>الاستراتيجيات (وسائط)</span><span data-en>Strategies (Media)</span></h3>
+    <div class="actions" data-guard>
+      <label for="stratInput" class="btn icon" title="رفع صور/فيديو"><i class="fa-solid fa-upload"></i></label>
+      <input id="stratInput" type="file" multiple accept="image/*,video/*" hidden>
+    </div>
+  </div>
+  <div class="media-grid" id="stratGrid"></div>
+</section>
+
+<!-- ===== Activities (images + videos) ===== -->
+<section id="activities" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-layer-group"></i><span data-ar>الأنشطة</span><span data-en>Activities</span></h3>
+    <div class="actions" data-guard>
+      <label for="actsInput" class="btn icon" title="رفع صور/فيديو"><i class="fa-solid fa-upload"></i></label>
+      <input id="actsInput" type="file" multiple accept="image/*,video/*" hidden>
+    </div>
+  </div>
+  <div class="media-grid" id="actsGrid"></div>
+</section>
+
+<!-- ===== NAFIS (exam prep) ===== -->
+<section id="nafis" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-graduation-cap"></i><span data-ar>نافِس – التحضير للاختبار</span><span data-en>NAFIS – Exam Prep</span></h3>
+    <div class="actions" data-guard>
+      <label for="nafisInput" class="btn icon" title="رفع صور/فيديو/PDF"><i class="fa-solid fa-upload"></i></label>
+      <input id="nafisInput" type="file" multiple accept="image/*,video/*,application/pdf" hidden>
+    </div>
+  </div>
+  <div class="media-grid" id="nafisGrid"></div>
+</section>
+
+<!-- ===== Teaching Skills & Strategies ===== -->
+<section id="skills" class="reveal">
+  <div class="section-head">
+    <h3 class="title"><i class="fa-solid fa-chalkboard-user"></i><span data-ar>مهارات واستراتيجيات التدريس</span><span data-en>Teaching Skills & Strategies</span></h3>
+  </div>
+  <div class="skills-grid">
+    <div class="skill"><i class="fa-solid fa-pen-to-square"></i><h4 data-ar>التعلّم اللغوي التواصلي</h4><h4 data-en>Communicative Language Learning</h4><p data-ar>قراءة وفهم، كتابة صحيحة، محادثة واستماع.</p><p data-en>Reading, writing accuracy, speaking & listening.</p></div>
+    <div class="skill"><i class="fa-solid fa-people-group"></i><h4 data-ar>التعلّم التعاوني والمشروعات</h4><h4 data-en>Cooperative & Project-Based Learning</h4><p data-ar>أدوار واضحة وروبريكات علنية.</p><p data-en>Clear roles & transparent rubrics.</p></div>
+    <div class="skill"><i class="fa-solid fa-gamepad"></i><h4 data-ar>اللعب المنظّم</h4><h4 data-en>Gamification</h4><p data-ar>نقاط وشارات وتحديات ترفع الدافعية.</p><p data-en>Points, badges, challenges.</p></div>
+    <div class="skill"><i class="fa-solid fa-rotate"></i><h4 data-ar>التعلّم بالمحطات</h4><h4 data-en>Station Rotation</h4><p data-ar>محطات قراءة/كتابة/استماع لفرق صغيرة.</p><p data-en>Small-group stations with differentiation.</p></div>
+    <div class="skill"><i class="fa-solid fa-clipboard-check"></i><h4 data-ar>تقويم بنائي سريع</h4><h4 data-en>Formative Checks</h4><p data-ar>مخارج تذاكر وقياسات قصيرة مستمرة.</p><p data-en>Exit tickets & short mastery checks.</p></div>
+    <div class="skill"><i class="fa-solid fa-brain"></i><h4 data-ar>استرجاع متباعد</h4><h4 data-en>Spaced & Retrieval Practice</h4><p data-ar>مراجعات زمنية تعزّز ثبات التعلّم.</p><p data-en>Spaced reviews & retrieval.</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div data-ar>© جميع الحقوق محفوظة | المعلمة حمدة صالح آل صلاح</div>
+    <div data-en class="en">© All rights reserved | Teacher Hamdah</div>
+  </div>
+</footer>
+
+<!-- Lightbox overlay -->
+<div id="overlay" role="dialog" aria-modal="true" aria-label="Viewer"></div>
+
+<!-- ===== Auth Modal ===== -->
+<div id="authModal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <h3 style="margin-top:0;color:#a31452" data-ar>تسجيل الدخول</h3>
+    <h3 style="margin-top:0;color:#a31452" data-en>Sign in</h3>
+    <input id="emailInput" type="email" class="input" placeholder="email@example.com" style="margin-bottom:8px" autocomplete="username">
+    <input id="passwordInput" type="password" class="input" placeholder="password" style="margin-bottom:8px" autocomplete="current-password">
+    <div class="cta" style="margin-top:12px">
+      <button id="signInBtn" class="btn" data-ar>تسجيل الدخول</button>
+      <button id="signInBtn_en" class="btn" data-en>Sign in</button>
+      <button id="closeAuth" class="btn secondary" data-ar>إغلاق</button>
+      <button id="closeAuth_en" class="btn secondary" data-en>Close</button>
+    </div>
+    <p id="authMsg" class="note" style="margin-top:10px;color:#a31452;font-weight:700"></p>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  /* ===== Language Toggle ===== */
+  const root = document.body;
+  document.getElementById('to-ar').onclick = ()=>{ root.classList.add('lang-ar'); root.classList.remove('lang-en'); };
+  document.getElementById('to-en').onclick = ()=>{ root.classList.add('lang-en'); root.classList.remove('lang-ar'); };
+
+  /* ===== Sections dropdown ===== */
+  const sectionsPanel = document.getElementById('sectionsPanel');
+  const sectionsBtn = document.getElementById('sectionsBtn');
+  const SECTIONS = [
+    ['about','fa-book-open','نبذة','About'],
+    ['intro','fa-paragraph','المقدمة','Introduction'],
+    ['vision','fa-eye','الرؤية 2030','Vision'],
+    ['mission','fa-bullseye','الرسالة','Mission'],
+    ['ksa-goals','fa-flag','أهداف التعليم','KSA Goals'],
+    ['ethics','fa-scale-balanced','الميثاق ودوري','Ethics & Role'],
+    ['cv','fa-id-card','السيرة','CV'],
+    ['certificates','fa-award','الشهادات','Certificates'],
+    ['ithaa','fa-broadcast-tower','فيديوهات الإذاعة','Al-Ithaa'],
+    ['strategy-media','fa-lightbulb','الاستراتيجيات','Strategies'],
+    ['activities','fa-layer-group','الأنشطة','Activities'],
+    ['nafis','fa-graduation-cap','نافِس','NAFIS'],
+    ['skills','fa-chalkboard-user','مهارات','Skills']
+  ];
+  sectionsPanel.innerHTML = SECTIONS
+    .map(([id,icon,ar,en])=>`<a href="#${id}"><i class="fa-solid ${icon}"></i><span data-ar>${ar}</span><span data-en>${en}</span></a>`)
+    .join('');
+  sectionsPanel.querySelectorAll('a').forEach(a=>a.addEventListener('click',e=>{
+    e.preventDefault(); sectionsPanel.style.display='none'; sectionsBtn.setAttribute('aria-expanded','false');
+    document.getElementById(a.getAttribute('href').slice(1)).scrollIntoView({behavior:'smooth'});
+  }));
+  sectionsBtn.onclick = ()=>{
+    const show = sectionsPanel.style.display!=='block';
+    sectionsPanel.style.display = show ? 'block' : 'none';
+    sectionsBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+  };
+
+  /* ===== Overlay / Viewer ===== */
+  const overlay = document.getElementById('overlay');
+  function lockBody(lock){ document.body.classList.toggle('no-scroll', !!lock); }
+  function buildWindow({ title, icon = 'fa-rectangle-list', actions = [] }){
+    overlay.innerHTML = `
+      <div class="win" role="document">
+        <div class="toolbar">
+          <div class="title">
+            <i class="fa-solid ${icon}"></i>
+            <span title="${title || ''}">${title || ''}</span>
+          </div>
+          <div class="actions">
+            ${actions.map(a =>
+              a.href
+                ? `<a class="btnx" ${a.download ? 'download' : ''} href="${a.href}" target="${a.target || '_self'}" rel="${a.rel || 'noopener'}" title="${a.label}">${a.label}</a>`
+                : `<button class="btnx" data-action="${a.action}" title="${a.label}">${a.label}</button>`
+            ).join('')}
+            <button class="btnx" data-action="close" aria-label="Close">✕ إغلاق</button>
+          </div>
+        </div>
+        <div class="content"><div class="content-inner"></div></div>
+      </div>`;
+    overlay.querySelector('[data-action="close"]').addEventListener('click', closeOverlay);
+    const onBackdrop = (e)=>{ if (e.target === overlay) closeOverlay(); };
+    overlay.addEventListener('click', onBackdrop, { once:true });
+    return { content: overlay.querySelector('.content-inner') };
+  }
+  function showOverlay(){ overlay.classList.add('show'); lockBody(true); }
+  function closeOverlay(){ overlay.classList.remove('show'); overlay.innerHTML=''; lockBody(false); }
+  window.closeOverlay = closeOverlay;
+
+  function openImage(src,name=''){
+    overlay.innerHTML=''; const actions=[{href:src,label:'Download',download:true},{href:src,label:'Open tab',target:'_blank',rel:'noopener'}];
+    const { content } = buildWindow({ title:name||'Image', icon:'fa-image', actions });
+    const img=new Image(); img.src=src; img.alt=name||'image'; img.style.maxHeight='84vh'; content.appendChild(img); showOverlay();
+  }
+  function openVideo(src,name=''){
+    overlay.innerHTML=''; const actions=[{href:src,label:'Download',download:true},{href:src,label:'Open tab',target:'_blank',rel:'noopener'}];
+    const { content } = buildWindow({ title:name||'Video', icon:'fa-film', actions });
+    const v=document.createElement('video'); v.src=src; v.controls=true; v.playsInline=true; v.autoplay=true; v.style.maxHeight='84vh'; content.appendChild(v); showOverlay();
+  }
+  function openPdf(src,name=''){
+    overlay.innerHTML=''; const actions=[{href:src,label:'Download',download:true},{href:src,label:'Open tab',target:'_blank',rel:'noopener'}];
+    const { content } = buildWindow({ title:name||'PDF', icon:'fa-file-pdf', actions });
+    const iframe=document.createElement('iframe'); iframe.src=src+(src.includes('#')?'':'#')+'toolbar=1&navpanes=0&zoom=auto'; content.appendChild(iframe); showOverlay();
+  }
+  window.openImage = openImage; window.openVideo = openVideo; window.openPdf = openPdf;
+
+  // Delegate .pdf-open
+  document.addEventListener('click', (e)=>{ const btn=e.target.closest('.pdf-open'); if(btn){ e.preventDefault(); openPdf(btn.dataset.open||btn.dataset.src||btn.href); } });
+
+  /* ===== Reveal on scroll ===== */
+  const io = new IntersectionObserver((entries)=>{ entries.forEach(en=>{ if (en.isIntersecting){ en.target.classList.add('show'); io.unobserve(en.target); } }); }, { threshold:.12 });
+  document.querySelectorAll('.reveal, .media-card, .media-pdf, .skill').forEach(el=>io.observe(el));
+
+  /* ===== Auth Modal – FIXED ===== */
+  const authModal = document.getElementById('authModal');
+  const emailInput = document.getElementById('emailInput');
+  const passwordInput = document.getElementById('passwordInput');
+  const msg = document.getElementById('authMsg');
+
+  const showAuth = show => { authModal.classList.toggle('show', !!show); authModal.setAttribute('aria-hidden', show ? 'false' : 'true'); };
+  const setMsg = t => { msg.textContent = t || ''; };
+  function setGuardVisible(isAuthed){
+    document.querySelectorAll('[data-guard]').forEach(el=>{ el.style.display = isAuthed ? 'flex' : 'none'; });
+    document.getElementById('logoutBtn').style.display = isAuthed ? 'inline-block' : 'none';
+  }
+  document.getElementById('loginBtn').onclick = ()=> showAuth(true);
+  document.getElementById('closeAuth').onclick = document.getElementById('closeAuth_en').onclick = ()=> showAuth(false);
+
+  /* ===== Supabase Setup ===== */
+  const SUPABASE_URL = 'https://fkqtmsgokpmzaqekubde.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZrcXRtc2dva3BtemFxZWt1YmRlIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjE3NTEwNDEsImV4cCI6MjA3NzMyNzA0MX0.eCOhWt1RCfc5brxO7S6KuuLsxGqXKoYfWEakfMu1zyw';
+  const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+  const MEDIA_BUCKET = 'mida';
+  const BASE = 'hamdah';
+  const PATH = {
+    CERTS: `${BASE}/certificates`,
+    ITHAA: `${BASE}/ithaa`,
+    STRAT: `${BASE}/strategy`,
+    ACTS:  `${BASE}/activities`,
+    NAFIS: `${BASE}/nafis`
+  };
+
+  async function getUser(){ const { data } = await supabaseClient.auth.getUser(); return data?.user ?? null; }
+  function requireUser(user){ if(!user){ showAuth(true); return false; } return true; }
+
+  document.getElementById('signInBtn').onclick = document.getElementById('signInBtn_en').onclick = async ()=>{
+    const email=(emailInput.value||'').trim(); const password=(passwordInput.value||'').trim();
+    if(!email||!password){ setMsg('أدخلي الإيميل وكلمة المرور / Enter email & password'); return; }
+    const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+    if(error){ setMsg('خطأ: ' + error.message); return; }
+    setMsg('تم تسجيل الدخول ✓'); showAuth(false);
+    const user = await getUser(); setGuardVisible(!!user);
+  };
+  document.getElementById('logoutBtn').onclick = async ()=>{ await supabaseClient.auth.signOut(); setMsg('تم تسجيل الخروج'); setGuardVisible(false); };
+
+  const publicUrl = path => supabaseClient.storage.from(MEDIA_BUCKET).getPublicUrl(path).data.publicUrl;
+
+  /* ===== Storage helpers ===== */
+  async function listAt(path){
+    const { data } = await supabaseClient.storage.from(MEDIA_BUCKET)
+      .list(path, { limit:200, sortBy:{column:'created_at', order:'desc'} });
+    return (data||[]).map(it=>({ name: it.name, path: `${path}/${it.name}`, url: publicUrl(`${path}/${it.name}`) }));
+  }
+  async function uploadManyAt(path, files){
+    const user = await getUser(); if(!requireUser(user)) return;
+    for(const f of files){
+      const safe = f.name.replace(/\s+/g,'_');
+      const to = `${path}/${Date.now()}_${safe}`;
+      await supabaseClient.storage.from(MEDIA_BUCKET).upload(to, f, { cacheControl:'3600', upsert:false });
+    }
+    loadAll();
+  }
+  async function removeFile(path){
+    const user = await getUser(); if(!requireUser(user)) return;
+    await supabaseClient.storage.from(MEDIA_BUCKET).remove([path]);
+    loadAll();
+  }
+
+  /* ===== Renderer (mixed grid with popup) ===== */
+  function renderMixedGrid(container, files){
+    if (!files.length){
+      container.innerHTML = '<p style="grid-column:1/-1;color:#7a5a67;margin:6px 2px">لا توجد عناصر حتى الآن.<span data-en> No items yet.</span></p>';
+      return;
+    }
+    container.innerHTML = files.map(f=>{
+      const isImg = /\.(png|jpe?g|webp|gif|svg)$/i.test(f.name);
+      const isVid = /\.(mp4|webm|ogg|mov)$/i.test(f.name);
+      const isPdf = /\.pdf$/i.test(f.name);
+
+      if (isImg){
+        return `
+          <div class="media-card reveal">
+            <div class="media-actions" data-guard>
+              <button class="icon-btn" data-del="${f.path}" title="حذف / Delete"><i class="fa-solid fa-trash"></i></button>
+              <a class="icon-btn" href="${f.url}" download title="تنزيل / Download"><i class="fa-solid fa-download"></i></a>
+            </div>
+            <div class="media-thumb" data-kind="image">
+              <img loading="lazy" src="${f.url}" alt="${f.name}" onclick="openImage('${f.url}','${f.name}')">
+            </div>
+          </div>`;
+      }
+      if (isVid){
+        return `
+          <div class="media-card reveal">
+            <div class="media-actions" data-guard>
+              <button class="icon-btn" data-del="${f.path}" title="حذف / Delete"><i class="fa-solid fa-trash"></i></button>
+              <a class="icon-btn" href="${f.url}" download title="تنزيل / Download"><i class="fa-solid fa-download"></i></a>
+            </div>
+            <div class="media-thumb" data-kind="video" onclick="openVideo('${f.url}')">
+              <video src="${f.url}" muted playsinline preload="metadata"></video>
+            </div>
+          </div>`;
+      }
+      if (isPdf){
+        return `
+          <div class="media-pdf reveal">
+            <div class="thumb">
+              <embed src="${f.url}#toolbar=0&navpanes=0&page=1" type="application/pdf" />
+              <button class="pdf-open" data-open="${f.url}" aria-label="Open PDF"></button>
+              <div class="pdf-actions" data-guard>
+                <button class="icon-btn" data-del="${f.path}" title="حذف / Delete"><i class="fa-solid fa-trash"></i></button>
+                <a class="icon-btn" href="${f.url}" download title="تنزيل / Download"><i class="fa-solid fa-download"></i></a>
+                <a class="icon-btn" href="${f.url}" target="_blank" rel="noopener" title="فتح صفحة جديدة"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+            <div class="pdf-body"><div class="pdf-name"><i class="fa-solid fa-file-pdf" style="color:#c2185b;margin-inline-start:4px"></i> ${f.name}</div></div>
+          </div>`;
+      }
+      return '';
+    }).join('');
+
+    container.querySelectorAll('[data-del]').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{ e.stopPropagation(); const path = btn.dataset.del;
+        if (confirm('هل تريدين حذف هذا الملف؟ / Delete this file?')) removeFile(path);
+      });
+    });
+
+    container.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  }
+
+  // Grids
+  const certsGrid = document.getElementById('certsGrid');
+  const ithaaGrid = document.getElementById('ithaaGrid');
+  const stratGrid = document.getElementById('stratGrid');
+  const actsGrid  = document.getElementById('actsGrid');
+  const nafisGrid = document.getElementById('nafisGrid');
+
+  // Inputs
+  document.getElementById('certsInput')?.addEventListener('change', e=>uploadManyAt(PATH.CERTS, e.target.files));
+  document.getElementById('ithaaInput')?.addEventListener('change', e=>uploadManyAt(PATH.ITHAA, e.target.files));
+  document.getElementById('stratInput')?.addEventListener('change', e=>uploadManyAt(PATH.STRAT, e.target.files));
+  document.getElementById('actsInput') ?.addEventListener('change', e=>uploadManyAt(PATH.ACTS , e.target.files));
+  document.getElementById('nafisInput')?.addEventListener('change', e=>uploadManyAt(PATH.NAFIS, e.target.files));
+
+  // Load all
+  async function loadAll(){
+    const [certs, ithaa, strat, acts, nafis, user] = await Promise.all([
+      listAt(PATH.CERTS), listAt(PATH.ITHAA), listAt(PATH.STRAT), listAt(PATH.ACTS), listAt(PATH.NAFIS), getUser()
+    ]);
+    renderMixedGrid(certsGrid, certs);
+    renderMixedGrid(ithaaGrid, ithaa);
+    renderMixedGrid(stratGrid, strat);
+    renderMixedGrid(actsGrid,  acts);
+    renderMixedGrid(nafisGrid, nafis);
+    setGuardVisible(!!user);
+  }
+  supabaseClient.auth.onAuthStateChange(async ()=>{ showAuth(false); loadAll(); });
+  loadAll();
+});
+</script>
+</body>
+</html>
